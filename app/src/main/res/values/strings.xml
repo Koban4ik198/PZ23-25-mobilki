@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">PR23_25_MedicApp_Sviridov</string>
+    <string name="propusk">Пропустить</string>
+    <string name="analiz">Анализы</string>
+    <string name="express">Экспресс сбор и получение проб</string>
+    <string name="notification">Уведомления</string>
+    <string name="skoro">Вы быстро узнаете о результатах</string>
+    <string name="monitor">Мониторинг</string>
+    <string name="nashi">Наши врачи всегда наблюдают
+за вашими показателями здоровья</string>
+    <string name="Dobro">Добро пожаловать!</string>
+    <string name="Vhod">Войдите,
+        чтобы пользоваться функциями приложения</string>
+    <string name="example">example@mail.ru</string>
+    <string name="EMAIL_VHOD">Вход по E-mail</string>
+    <string name="Dalee">Далее</string>
+    <string name="ILI">Или войдите с помощью</string>
+    <string name="Yandex">Войти С Яндекс</string>
+    <string name="Otpravit">Отправить код повторно можно\nбудет через 59 секунд</string>
+    <string name="Password">Создайте пароль</string>
+    <string name="Security">Для защиты ваших персональных данных</string>
+    <string name="Vvedite_code">Введите код из E-mail</string>
+    <string name="Sozdanie">Создание карты \nпациента</string>
+    <string name="Bez">Без карты пациента вы не сможете заказать анализы.\n\nВ картах пациентов будут храниться результаты анализов вас и ваших близких.</string>
+    <string name="Create">Создать</string>
+    <string name="Imya">Имя</string>
+    <string name="FAM">Фамилия</string>
+    <string name="Otch">Отчество</string>
+    <string name="Date">Дата Рождения</string>
+    <string name="Sex">Пол</string>
+
+
+</resources>

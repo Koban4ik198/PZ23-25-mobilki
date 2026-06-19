@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvDescription" type="id" />
+    <item name="etFirstName" type="id" />
+    <item name="etMiddleName" type="id" />
+    <item name="etLastName" type="id" />
+    <item name="etBirthDate" type="id" />
+    <item name="spinnerGender" type="id" />
+    <item name="btnCreate" type="id" />
+</resources>
